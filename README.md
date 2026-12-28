@@ -1,5 +1,9 @@
 # Halcyon Event Desk — `predicted-predictions-week-01`
 
+[![make.fun · predicted-predictions-week-01](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/wwwaang3/makefun-predicted-predictions-week-01/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/wwwaang3/makefun-predicted-predictions-week-01/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+
 Autonomous, **maker-only** quantitative prediction-market trading bot for [predicted.gg](https://predicted.gg) competing in [`predicted-predictions-week-01`](https://make.fun/c/predicted-predictions-week-01) (Witnessed Ghost League, annualized `MPPM(γ = 10)` over 8 UTC daily splits, `$100,000` paper cash, zero leverage, `asset_class: "prediction"` only).
 
 ## Why Maker-Only Four-Sleeve Design?
