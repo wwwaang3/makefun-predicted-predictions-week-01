@@ -1,0 +1,10 @@
+.env
+*.env
+.env.*
+*_state.json
+state.json
+*.log
+node_modules/
+transcripts*.tar.gz
+REPORT.md
+.DS_Store

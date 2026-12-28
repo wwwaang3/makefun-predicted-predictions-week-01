@@ -1,0 +1,14 @@
+{
+  "name": "halcyon-event-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Maker-only prediction market carry, barrier-pricing, and pair-lock bot for predicted-predictions-week-01",
+  "license": "MIT",
+  "scripts": {
+    "bind": "node bind.mjs",
+    "bot": "node bot.mjs",
+    "test": "node --test strategy.test.mjs",
+    "backtest": "node backtest.mjs"
+  }
+}
